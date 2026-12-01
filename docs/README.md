@@ -21,6 +21,7 @@ docs/
 ├── backlog-atividade-hexagonal.md
 ├── entrega-documentacao.md      # consolidação submetida (visão + C4 + 4 ADRs)
 ├── evolucao-arquitetural.md     # segurança de APIs e evolução tecnológica (pesquisa)
+├── apresentacao-banco-comunitario.pdf  # slides da apresentação final (14 páginas)
 └── img/
     └── evolucao-arquitetura-alvo.svg   # arquitetura alvo (derivada do bloco Mermaid)
 ```
@@ -38,7 +39,7 @@ docs/
 | Consolidação para submissão | documento único | [`entrega-documentacao.md`](./entrega-documentacao.md) |
 
 **Repositório:** <https://github.com/robertoSilva-ux/bancoComunitario>
-**Branch da entrega:** `entrega-4`
+**Branch da entrega:** `entrega-final`
 
 ## Evolução do projeto
 
@@ -46,8 +47,11 @@ docs/
 refresh rotativo, rate limiting) e de **evolução tecnológica** (borda/API Gateway, mensageria com outbox,
 observabilidade e Redis), a lacuna de **informação para dimensionar** (demanda × latência × concorrência × custo
 por requisição) e o que ela muda no desenho, com justificativa por lacuna do projeto, trade-offs, sequenciamento por gatilho
-(ondas 0–2) e o roteiro da seção "Possíveis evoluções" da apresentação final. **Nada dele está implementado**:
+(ondas 0–2) e o roteiro da seção *09 · As propostas para o futuro* da apresentação final. **Nada dele está implementado**:
 é pesquisa e critério de decisão, não estado do código.
+
+**Apresentação final:** [`apresentacao-banco-comunitario.pdf`](./apresentacao-banco-comunitario.pdf) — 14 slides da
+entrega final; a seção *09 · As propostas para o futuro* condensa as ondas de evolução descritas no documento acima.
 
 ## Por que ADR e por que C4
 
