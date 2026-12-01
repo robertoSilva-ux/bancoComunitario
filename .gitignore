@@ -9,3 +9,5 @@ dist/
 .cursor/skills/
 .agents/skills/
 .devin/skills/
+# Imagem derivada do bloco Mermaid de docs/evolucao-arquitetural.md (o .svg é a fonte versionada).
+docs/img/*.png
