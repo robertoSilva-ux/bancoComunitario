@@ -74,7 +74,7 @@ O módulo hexagonal não depende de Express nem de Prisma: `npm run check:hexago
 
 Antes de iniciar, certifique-se de ter instalado em sua máquina:
 
-- **Node.js** 22 ou superior (o projeto foi desenvolvido e testado no Node 26)
+- **Node.js** 22.18 ou superior — faixa declarada pelo Prisma 8 RC (`^22.18 || ^24.11 || >=26`), o que deixa de fora o Node 23 e o 25. A suíte completa (51 testes) foi verificada em 22.12, 22.23, 23.11, 24.23 e 26.12.
 - **npm** (Gerenciador de pacotes padrão do Node.js)
 - **PostgreSQL** 15 ou superior, acessível por uma string de conexão
 
